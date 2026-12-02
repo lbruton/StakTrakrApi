@@ -1,32 +1,34 @@
 {
   "slug": "kangaroo-gold-tenth",
-  "window_start": "2026-12-02T05:00:00Z",
-  "median_price": 422.06,
-  "lowest_price": 403.98,
+  "window_start": "2026-12-02T05:30:00Z",
+  "median_price": 420.44,
+  "lowest_price": 405.83,
   "vendors": {
     "apmex": {
-      "price": 431.01,
+      "price": 431.64,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "monumentmetals": {
-      "price": 403.98,
+      "price": 405.83,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
     },
     "sdbullion": {
-      "price": 419.2,
+      "price": 420.44,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 422.06,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-02T03:30:01.588Z"
     }
   },
   "availability_by_site": {
@@ -34,26 +36,15 @@
     "herobullion": false,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
     "bullionexchanges": true,
-    "jmbullion": true
+    "jmbullion": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 429.86
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-01T04:00:00.000Z",
-      "median": 429.38,
-      "low": 407.39,
-      "vendors": {
-        "apmex": 434.85,
-        "monumentmetals": 407.39,
-        "summitmetals": 429.38,
-        "sdbullion": 423.52
-      }
-    },
     {
       "window": "2026-12-01T05:00:00.000Z",
       "median": 429.46,
@@ -313,6 +304,16 @@
         "monumentmetals": 403.98,
         "apmex": 431.01,
         "sdbullion": 419.2
+      }
+    },
+    {
+      "window": "2026-12-02T05:00:00.000Z",
+      "median": 420.44,
+      "low": 405.83,
+      "vendors": {
+        "sdbullion": 420.44,
+        "monumentmetals": 405.83,
+        "apmex": 431.64
       }
     }
   ]
