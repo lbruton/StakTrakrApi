@@ -1,11 +1,11 @@
 {
   "slug": "age",
-  "window_start": "2026-12-02T04:00:00Z",
+  "window_start": "2026-12-02T04:30:00Z",
   "median_price": 3852.24,
   "lowest_price": 3725.79,
   "vendors": {
     "apmex": {
-      "price": 3885.49,
+      "price": 3905.99,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -17,13 +17,13 @@
       "inStock": true
     },
     "jmbullion": {
-      "price": 3905.63,
+      "price": 3920.06,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "mintbuilder": {
-      "price": 3813.49,
+      "price": 3832.59,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -42,9 +42,11 @@
     },
     "summitmetals": {
       "price": 3887.95,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-02T02:30:01.373Z"
     }
   },
   "availability_by_site": {
@@ -55,27 +57,14 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 3785.7
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-01T03:00:00.000Z",
-      "median": 3891.28,
-      "low": 3812.04,
-      "vendors": {
-        "sdbullion": 3891.28,
-        "gainesvillecoins": 3812.04,
-        "apmex": 3924.39,
-        "monumentmetals": 3856,
-        "jmbullion": 3979.47,
-        "mintbuilder": 3851.79
-      }
-    },
     {
       "window": "2026-12-01T04:00:00.000Z",
       "median": 3915.27,
@@ -389,6 +378,16 @@
         "sdbullion": 3852.24,
         "mintbuilder": 3813.49,
         "gainesvillecoins": 3770.72
+      }
+    },
+    {
+      "window": "2026-12-02T04:00:00.000Z",
+      "median": 3905.99,
+      "low": 3832.59,
+      "vendors": {
+        "mintbuilder": 3832.59,
+        "jmbullion": 3920.06,
+        "apmex": 3905.99
       }
     }
   ]
