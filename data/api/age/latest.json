@@ -1,8 +1,8 @@
 {
   "slug": "age",
-  "window_start": "2026-12-02T12:00:00Z",
+  "window_start": "2026-12-02T12:30:00Z",
   "median_price": 3910.02,
-  "lowest_price": 3782.89,
+  "lowest_price": 3788.89,
   "vendors": {
     "apmex": {
       "price": 3939.89,
@@ -17,19 +17,19 @@
       "inStock": true
     },
     "jmbullion": {
-      "price": 3952.98,
+      "price": 3962.85,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "mintbuilder": {
-      "price": 3870.69,
+      "price": 3874.69,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "monumentmetals": {
-      "price": 3782.89,
+      "price": 3788.89,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
@@ -42,9 +42,11 @@
     },
     "summitmetals": {
       "price": 3953.09,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-02T10:30:01.240Z"
     }
   },
   "availability_by_site": {
@@ -55,27 +57,14 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 3785.7
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-01T11:00:00.000Z",
-      "median": 3945.1,
-      "low": 3865.17,
-      "vendors": {
-        "mintbuilder": 3902.29,
-        "sdbullion": 3945.1,
-        "monumentmetals": 3905.3,
-        "jmbullion": 3978.65,
-        "gainesvillecoins": 3865.17,
-        "apmex": 3973.59
-      }
-    },
     {
       "window": "2026-12-01T12:00:00.000Z",
       "median": 3921.96,
@@ -395,6 +384,16 @@
         "monumentmetals": 3782.89,
         "mintbuilder": 3870.69,
         "apmex": 3939.89
+      }
+    },
+    {
+      "window": "2026-12-02T12:00:00.000Z",
+      "median": 3874.69,
+      "low": 3788.89,
+      "vendors": {
+        "monumentmetals": 3788.89,
+        "mintbuilder": 3874.69,
+        "jmbullion": 3962.85
       }
     }
   ]
