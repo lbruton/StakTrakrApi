@@ -1,7 +1,7 @@
 {
   "slug": "krugerrand-gold",
-  "window_start": "2026-12-02T07:00:00Z",
-  "median_price": 3722.31,
+  "window_start": "2026-12-02T07:30:00Z",
+  "median_price": 3705.05,
   "lowest_price": 3655.19,
   "vendors": {
     "apmex": {
@@ -17,7 +17,7 @@
       "inStock": true
     },
     "gainesvillecoins": {
-      "price": 3679.12,
+      "price": 3675.82,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -29,16 +29,18 @@
       "inStock": true
     },
     "sdbullion": {
-      "price": 3722.31,
+      "price": 3722.1,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 3756.84,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-02T05:30:02.267Z"
     }
   },
   "availability_by_site": {
@@ -48,27 +50,14 @@
     "herobullion": false,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "jmbullion": true
+    "jmbullion": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 3814.85
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-01T06:00:00.000Z",
-      "median": 3751.24,
-      "low": 3688.89,
-      "vendors": {
-        "gainesvillecoins": 3701.16,
-        "bullionexchanges": 3688.89,
-        "sdbullion": 3751.24,
-        "summitmetals": 3787.67,
-        "monumentmetals": 3744.7,
-        "apmex": 3820.09
-      }
-    },
     {
       "window": "2026-12-01T07:00:00.000Z",
       "median": 3751.7,
@@ -377,6 +366,15 @@
         "apmex": 3790.89,
         "monumentmetals": 3705.05,
         "bullionexchanges": 3655.19
+      }
+    },
+    {
+      "window": "2026-12-02T07:00:00.000Z",
+      "median": 3722.1,
+      "low": 3675.82,
+      "vendors": {
+        "gainesvillecoins": 3675.82,
+        "sdbullion": 3722.1
       }
     }
   ]
