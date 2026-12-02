@@ -1,7 +1,7 @@
 {
   "slug": "kangaroo-gold-tenth",
-  "window_start": "2026-12-02T22:00:00Z",
-  "median_price": 432.49,
+  "window_start": "2026-12-02T22:30:00Z",
+  "median_price": 425.92,
   "lowest_price": 410.11,
   "vendors": {
     "apmex": {
@@ -17,16 +17,18 @@
       "inStock": true
     },
     "sdbullion": {
-      "price": 425.91,
+      "price": 425.92,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 432.49,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-02T20:30:01.468Z"
     }
   },
   "availability_by_site": {
@@ -34,26 +36,15 @@
     "herobullion": false,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
     "bullionexchanges": true,
-    "jmbullion": true
+    "jmbullion": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 429.86
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-01T21:00:00.000Z",
-      "median": 425.23,
-      "low": 404.55,
-      "vendors": {
-        "monumentmetals": 404.55,
-        "summitmetals": 425.23,
-        "sdbullion": 419.59,
-        "apmex": 431.55
-      }
-    },
     {
       "window": "2026-12-01T22:00:00.000Z",
       "median": 419.65,
@@ -304,6 +295,14 @@
         "monumentmetals": 410.11,
         "sdbullion": 425.91,
         "apmex": 438.03
+      }
+    },
+    {
+      "window": "2026-12-02T22:00:00.000Z",
+      "median": 425.92,
+      "low": 425.92,
+      "vendors": {
+        "sdbullion": 425.92
       }
     }
   ]
