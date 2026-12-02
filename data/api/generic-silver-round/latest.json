@@ -1,11 +1,11 @@
 {
   "slug": "generic-silver-round",
-  "window_start": "2026-12-02T09:00:00Z",
-  "median_price": 47.11,
-  "lowest_price": 43.89,
+  "window_start": "2026-12-02T09:30:00Z",
+  "median_price": 47.62,
+  "lowest_price": 43.8,
   "vendors": {
     "apmex": {
-      "price": 54.01,
+      "price": 53.9,
       "confidence": 15,
       "source": "firecrawl",
       "inStock": true
@@ -17,14 +17,14 @@
       "inStock": true
     },
     "herobullion": {
-      "price": 47.71,
+      "price": 47.62,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "mintbuilder": {
-      "price": 43.89,
-      "confidence": 50,
+      "price": 43.8,
+      "confidence": 35,
       "source": "firecrawl",
       "inStock": true
     },
@@ -42,9 +42,11 @@
     },
     "summitmetals": {
       "price": 46.94,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-02T07:30:01.729Z"
     }
   },
   "availability_by_site": {
@@ -54,25 +56,12 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-01T08:00:00.000Z",
-      "median": 47.85,
-      "low": 44.54,
-      "vendors": {
-        "herobullion": 47.85,
-        "monumentmetals": 47.67,
-        "apmex": 54.27,
-        "sdbullion": 48.64,
-        "mintbuilder": 46.41,
-        "gainesvillecoins": 44.54
-      }
-    },
     {
       "window": "2026-12-01T09:00:00.000Z",
       "median": 48.23,
@@ -389,6 +378,16 @@
         "monumentmetals": 47.11,
         "herobullion": 47.71,
         "mintbuilder": 43.89
+      }
+    },
+    {
+      "window": "2026-12-02T09:00:00.000Z",
+      "median": 47.62,
+      "low": 43.8,
+      "vendors": {
+        "mintbuilder": 43.8,
+        "herobullion": 47.62,
+        "apmex": 53.9
       }
     }
   ]
