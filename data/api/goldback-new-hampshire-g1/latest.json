@@ -4,12 +4,6 @@
   "median_price": 7.1,
   "lowest_price": 6.98,
   "vendors": {
-    "apmex": {
-      "price": 7.1,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
-    },
     "bullionexchanges": {
       "price": 6.98,
       "confidence": 80,
@@ -30,12 +24,14 @@
     }
   },
   "availability_by_site": {
-    "apmex": true,
+    "apmex": false,
     "bullionexchanges": true,
     "herobullion": true,
     "sdbullion": true
   },
-  "last_known_price_by_site": {},
+  "last_known_price_by_site": {
+    "apmex": 7.1
+  },
   "last_available_date_by_site": {},
   "windows_24h": [
     {
@@ -303,11 +299,12 @@
     },
     {
       "window": "2026-12-02T09:00:00.000Z",
-      "median": 7.93,
+      "median": 7.1,
       "low": 6.98,
       "vendors": {
         "herobullion": 7.93,
-        "bullionexchanges": 6.98
+        "bullionexchanges": 6.98,
+        "sdbullion": 7.1
       }
     }
   ]
