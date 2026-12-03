@@ -1,7 +1,7 @@
 {
   "slug": "age",
-  "window_start": "2026-12-03T15:00:00Z",
-  "median_price": 4033.54,
+  "window_start": "2026-12-03T15:30:00Z",
+  "median_price": 4041.58,
   "lowest_price": 3912.49,
   "vendors": {
     "apmex": {
@@ -11,7 +11,7 @@
       "inStock": true
     },
     "gainesvillecoins": {
-      "price": 3954.55,
+      "price": 3965.79,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -35,16 +35,18 @@
       "inStock": true
     },
     "sdbullion": {
-      "price": 4033.54,
+      "price": 4041.58,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 4089.02,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-03T13:30:02.008Z"
     }
   },
   "availability_by_site": {
@@ -55,28 +57,14 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 3785.7
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-02T14:00:00.000Z",
-      "median": 3922.78,
-      "low": 3799.89,
-      "vendors": {
-        "gainesvillecoins": 3842.56,
-        "apmex": 3953.49,
-        "sdbullion": 3922.78,
-        "summitmetals": 3967.55,
-        "monumentmetals": 3799.89,
-        "mintbuilder": 3881.59,
-        "jmbullion": 3981.62
-      }
-    },
     {
       "window": "2026-12-02T15:00:00.000Z",
       "median": 3920.29,
@@ -403,6 +391,15 @@
         "apmex": 4061.19,
         "mintbuilder": 3912.49,
         "sdbullion": 4033.54
+      }
+    },
+    {
+      "window": "2026-12-03T15:00:00.000Z",
+      "median": 4041.58,
+      "low": 3965.79,
+      "vendors": {
+        "gainesvillecoins": 3965.79,
+        "sdbullion": 4041.58
       }
     }
   ]
