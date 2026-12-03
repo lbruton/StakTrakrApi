@@ -1,11 +1,11 @@
 {
   "slug": "generic-silver-round",
   "window_start": "2026-12-03T09:30:00Z",
-  "median_price": 49.56,
+  "median_price": 49.66,
   "lowest_price": 45.42,
   "vendors": {
     "apmex": {
-      "price": 55.82,
+      "price": 55.72,
       "confidence": 15,
       "source": "firecrawl",
       "inStock": true
@@ -17,7 +17,7 @@
       "inStock": true
     },
     "herobullion": {
-      "price": 49.56,
+      "price": 49.66,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -29,24 +29,16 @@
       "inStock": true
     },
     "monumentmetals": {
-      "price": 48.6,
+      "price": 48.72,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "sdbullion": {
-      "price": 49.87,
+      "price": 50.07,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
-    },
-    "summitmetals": {
-      "price": 47.72,
-      "confidence": null,
-      "source": "turso_last_known",
-      "inStock": true,
-      "stale": true,
-      "stale_since": "2026-12-02T16:30:01.984Z"
     }
   },
   "availability_by_site": {
@@ -56,10 +48,12 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "bullionexchanges": true,
-    "summitmetals": true
+    "summitmetals": false,
+    "bullionexchanges": true
   },
-  "last_known_price_by_site": {},
+  "last_known_price_by_site": {
+    "summitmetals": 47.72
+  },
   "last_available_date_by_site": {},
   "windows_24h": [
     {
@@ -382,11 +376,15 @@
     },
     {
       "window": "2026-12-03T09:00:00.000Z",
-      "median": 46.06,
+      "median": 49.66,
       "low": 45.42,
       "vendors": {
         "gainesvillecoins": 46.06,
-        "mintbuilder": 45.42
+        "mintbuilder": 45.42,
+        "sdbullion": 50.07,
+        "apmex": 55.72,
+        "monumentmetals": 48.72,
+        "herobullion": 49.66
       }
     }
   ]
