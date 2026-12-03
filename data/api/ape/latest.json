@@ -1,11 +1,11 @@
 {
   "slug": "ape",
-  "window_start": "2026-12-03T09:00:00Z",
+  "window_start": "2026-12-03T09:30:00Z",
   "median_price": 1671.59,
-  "lowest_price": 1522.1,
+  "lowest_price": 1515.2,
   "vendors": {
     "apmex": {
-      "price": 1713.89,
+      "price": 1716.99,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -17,13 +17,13 @@
       "inStock": true
     },
     "mintbuilder": {
-      "price": 1522.1,
+      "price": 1515.2,
       "confidence": 35,
       "source": "firecrawl",
       "inStock": true
     },
     "monumentmetals": {
-      "price": 1527.9,
+      "price": 1529.8,
       "confidence": 35,
       "source": "firecrawl",
       "inStock": true
@@ -36,9 +36,11 @@
     },
     "summitmetals": {
       "price": 1660.28,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-03T07:30:02.226Z"
     }
   },
   "availability_by_site": {
@@ -48,26 +50,14 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 1451.11
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-02T08:00:00.000Z",
-      "median": 1628.69,
-      "low": 1472,
-      "vendors": {
-        "sdbullion": 1628.69,
-        "jmbullion": 1668.69,
-        "monumentmetals": 1486.8,
-        "mintbuilder": 1472,
-        "apmex": 1670.69
-      }
-    },
     {
       "window": "2026-12-02T09:00:00.000Z",
       "median": 1623.79,
@@ -369,6 +359,16 @@
         "sdbullion": 1671.59,
         "apmex": 1713.89,
         "monumentmetals": 1527.9
+      }
+    },
+    {
+      "window": "2026-12-03T09:00:00.000Z",
+      "median": 1529.8,
+      "low": 1515.2,
+      "vendors": {
+        "apmex": 1716.99,
+        "mintbuilder": 1515.2,
+        "monumentmetals": 1529.8
       }
     }
   ]
