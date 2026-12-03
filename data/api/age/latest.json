@@ -1,7 +1,7 @@
 {
   "slug": "age",
-  "window_start": "2026-12-03T05:00:00Z",
-  "median_price": 3940.39,
+  "window_start": "2026-12-03T05:30:00Z",
+  "median_price": 3930.35,
   "lowest_price": 3814.69,
   "vendors": {
     "apmex": {
@@ -17,7 +17,7 @@
       "inStock": true
     },
     "jmbullion": {
-      "price": 3989.02,
+      "price": 3977.46,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -30,52 +30,39 @@
     },
     "monumentmetals": {
       "price": 3814.69,
-      "confidence": 50,
+      "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "sdbullion": {
-      "price": 3940.39,
+      "price": 3930.35,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 3983.32,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-03T03:30:01.604Z"
     }
   },
   "availability_by_site": {
     "apmex": true,
     "gainesvillecoins": true,
-    "herobullion": false,
     "jmbullion": true,
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "herobullion": true,
+    "summitmetals": true
   },
-  "last_known_price_by_site": {
-    "herobullion": 3785.7
-  },
+  "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-02T04:00:00.000Z",
-      "median": 3876.94,
-      "low": 3754.59,
-      "vendors": {
-        "mintbuilder": 3832.59,
-        "jmbullion": 3920.06,
-        "apmex": 3905.99,
-        "sdbullion": 3876.94,
-        "monumentmetals": 3754.59,
-        "gainesvillecoins": 3797.45
-      }
-    },
     {
       "window": "2026-12-02T05:00:00.000Z",
       "median": 3880.34,
@@ -404,6 +391,15 @@
         "monumentmetals": 3814.69,
         "gainesvillecoins": 3858.6,
         "mintbuilder": 3900.99
+      }
+    },
+    {
+      "window": "2026-12-03T05:00:00.000Z",
+      "median": 3977.46,
+      "low": 3930.35,
+      "vendors": {
+        "jmbullion": 3977.46,
+        "sdbullion": 3930.35
       }
     }
   ]
