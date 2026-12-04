@@ -1,11 +1,11 @@
 {
   "slug": "ape",
-  "window_start": "2026-12-04T20:00:00Z",
-  "median_price": 1668.32,
-  "lowest_price": 1531.6,
+  "window_start": "2026-12-04T20:30:00Z",
+  "median_price": 1664.09,
+  "lowest_price": 1523,
   "vendors": {
     "apmex": {
-      "price": 1733.49,
+      "price": 1728.49,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
@@ -17,7 +17,7 @@
       "inStock": true
     },
     "mintbuilder": {
-      "price": 1531.6,
+      "price": 1523,
       "confidence": 35,
       "source": "firecrawl",
       "inStock": true
@@ -36,9 +36,11 @@
     },
     "summitmetals": {
       "price": 1668.32,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-04T18:30:01.724Z"
     }
   },
   "availability_by_site": {
@@ -48,27 +50,14 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 1451.11
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-03T19:00:00.000Z",
-      "median": 1680.99,
-      "low": 1523.7,
-      "vendors": {
-        "monumentmetals": 1541.2,
-        "summitmetals": 1665.04,
-        "apmex": 1731.39,
-        "jmbullion": 1717.09,
-        "mintbuilder": 1523.7,
-        "sdbullion": 1680.99
-      }
-    },
     {
       "window": "2026-12-03T20:00:00.000Z",
       "median": 1673.19,
@@ -373,6 +362,15 @@
         "jmbullion": 1664.09,
         "sdbullion": 1684.59,
         "apmex": 1733.49
+      }
+    },
+    {
+      "window": "2026-12-04T20:00:00.000Z",
+      "median": 1728.49,
+      "low": 1523,
+      "vendors": {
+        "mintbuilder": 1523,
+        "apmex": 1728.49
       }
     }
   ]
