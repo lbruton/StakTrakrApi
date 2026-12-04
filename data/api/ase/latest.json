@@ -1,11 +1,11 @@
 {
   "slug": "ase",
-  "window_start": "2026-12-04T22:00:00Z",
+  "window_start": "2026-12-04T22:30:00Z",
   "median_price": 55.3,
   "lowest_price": 46.28,
   "vendors": {
     "apmex": {
-      "price": 63.05,
+      "price": 63.01,
       "confidence": 15,
       "source": "firecrawl",
       "inStock": true
@@ -17,7 +17,7 @@
       "inStock": true
     },
     "gainesvillecoins": {
-      "price": 52.56,
+      "price": 52.58,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
@@ -29,7 +29,7 @@
       "inStock": true
     },
     "jmbullion": {
-      "price": 63.93,
+      "price": 64.12,
       "confidence": 15,
       "source": "firecrawl",
       "inStock": true
@@ -47,16 +47,18 @@
       "inStock": true
     },
     "sdbullion": {
-      "price": 58.96,
+      "price": 58.89,
       "confidence": 30,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 57.13,
-      "confidence": 50,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-04T20:30:02.251Z"
     }
   },
   "availability_by_site": {
@@ -73,22 +75,6 @@
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-03T21:00:00.000Z",
-      "median": 55.66,
-      "low": 46.07,
-      "vendors": {
-        "herobullion": 55.66,
-        "jmbullion": 63.77,
-        "mintbuilder": 46.07,
-        "gainesvillecoins": 52.27,
-        "monumentmetals": 54.43,
-        "apmex": 62.68,
-        "summitmetals": 57.26,
-        "sdbullion": 58.54,
-        "bullionexchanges": 53.42
-      }
-    },
     {
       "window": "2026-12-03T22:00:00.000Z",
       "median": 55.54,
@@ -464,6 +450,17 @@
         "apmex": 63.05,
         "bullionexchanges": 53.59,
         "sdbullion": 58.96
+      }
+    },
+    {
+      "window": "2026-12-04T22:00:00.000Z",
+      "median": 63.01,
+      "low": 52.58,
+      "vendors": {
+        "gainesvillecoins": 52.58,
+        "apmex": 63.01,
+        "jmbullion": 64.12,
+        "sdbullion": 58.89
       }
     }
   ]
