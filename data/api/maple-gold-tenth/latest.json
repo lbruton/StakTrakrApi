@@ -1,7 +1,7 @@
 {
   "slug": "maple-gold-tenth",
-  "window_start": "2026-12-04T06:00:00Z",
-  "median_price": 420.89,
+  "window_start": "2026-12-04T06:30:00Z",
+  "median_price": 410.26,
   "lowest_price": 391.65,
   "vendors": {
     "apmex": {
@@ -11,8 +11,8 @@
       "inStock": true
     },
     "bullionexchanges": {
-      "price": 403.01,
-      "confidence": 50,
+      "price": 401.04,
+      "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
@@ -23,7 +23,7 @@
       "inStock": true
     },
     "monumentmetals": {
-      "price": 411.11,
+      "price": 410.26,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -36,9 +36,11 @@
     },
     "summitmetals": {
       "price": 435.37,
-      "confidence": 50,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-04T04:30:01.638Z"
     }
   },
   "availability_by_site": {
@@ -49,8 +51,8 @@
     "mintbuilder": false,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "jmbullion": true
+    "jmbullion": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 456.94,
@@ -58,18 +60,6 @@
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-03T05:00:00.000Z",
-      "median": 403.08,
-      "low": 392.25,
-      "vendors": {
-        "sdbullion": 403.08,
-        "bullionexchanges": 401.64,
-        "monumentmetals": 410.04,
-        "gainesvillecoins": 392.25,
-        "apmex": 462.95
-      }
-    },
     {
       "window": "2026-12-03T06:00:00.000Z",
       "median": 413.41,
@@ -372,6 +362,15 @@
         "bullionexchanges": 403.01,
         "sdbullion": 420.89,
         "monumentmetals": 411.11
+      }
+    },
+    {
+      "window": "2026-12-04T06:00:00.000Z",
+      "median": 410.26,
+      "low": 401.04,
+      "vendors": {
+        "bullionexchanges": 401.04,
+        "monumentmetals": 410.26
       }
     }
   ]
