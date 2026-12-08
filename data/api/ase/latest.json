@@ -1,8 +1,8 @@
 {
   "slug": "ase",
-  "window_start": "2026-12-08T04:00:00Z",
+  "window_start": "2026-12-08T04:30:00Z",
   "median_price": 54.74,
-  "lowest_price": 45.93,
+  "lowest_price": 45.75,
   "vendors": {
     "apmex": {
       "price": 62.7,
@@ -28,14 +28,8 @@
       "source": "firecrawl",
       "inStock": true
     },
-    "jmbullion": {
-      "price": 63.61,
-      "confidence": 15,
-      "source": "firecrawl",
-      "inStock": true
-    },
     "mintbuilder": {
-      "price": 45.93,
+      "price": 45.75,
       "confidence": 15,
       "source": "firecrawl",
       "inStock": true
@@ -53,10 +47,18 @@
       "inStock": true
     },
     "summitmetals": {
-      "price": 56.47,
-      "confidence": 50,
+      "price": 56.35,
+      "confidence": 80,
       "source": "firecrawl",
       "inStock": true
+    },
+    "jmbullion": {
+      "price": 63.61,
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-08T02:30:01.674Z"
     }
   },
   "availability_by_site": {
@@ -64,31 +66,15 @@
     "bullionexchanges": true,
     "gainesvillecoins": true,
     "herobullion": true,
-    "jmbullion": true,
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true
+    "summitmetals": true,
+    "jmbullion": true
   },
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-07T03:00:00.000Z",
-      "median": 55.1,
-      "low": 46.03,
-      "vendors": {
-        "sdbullion": 58.59,
-        "herobullion": 55.1,
-        "apmex": 62.77,
-        "bullionexchanges": 53.43,
-        "summitmetals": 56.8,
-        "mintbuilder": 46.03,
-        "monumentmetals": 54.41,
-        "jmbullion": 63.97,
-        "gainesvillecoins": 52.24
-      }
-    },
     {
       "window": "2026-12-07T04:00:00.000Z",
       "median": 54.81,
@@ -469,6 +455,15 @@
         "herobullion": 54.74,
         "gainesvillecoins": 52.24,
         "bullionexchanges": 53.27
+      }
+    },
+    {
+      "window": "2026-12-08T04:00:00.000Z",
+      "median": 56.35,
+      "low": 45.75,
+      "vendors": {
+        "mintbuilder": 45.75,
+        "summitmetals": 56.35
       }
     }
   ]
