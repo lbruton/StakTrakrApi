@@ -1,8 +1,8 @@
 {
   "slug": "maple-gold-tenth",
-  "window_start": "2026-12-08T09:00:00Z",
-  "median_price": 434.76,
-  "lowest_price": 405.87,
+  "window_start": "2026-12-08T09:30:00Z",
+  "median_price": 424.18,
+  "lowest_price": 405.89,
   "vendors": {
     "apmex": {
       "price": 478.94,
@@ -11,13 +11,13 @@
       "inStock": true
     },
     "bullionexchanges": {
-      "price": 422.97,
+      "price": 423.39,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "gainesvillecoins": {
-      "price": 405.87,
+      "price": 405.89,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
@@ -36,9 +36,11 @@
     },
     "summitmetals": {
       "price": 434.76,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-08T07:30:01.336Z"
     }
   },
   "availability_by_site": {
@@ -49,8 +51,8 @@
     "mintbuilder": false,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "jmbullion": true
+    "jmbullion": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 456.94,
@@ -58,18 +60,6 @@
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-07T08:00:00.000Z",
-      "median": 437.02,
-      "low": 406.85,
-      "vendors": {
-        "sdbullion": 437.02,
-        "gainesvillecoins": 406.85,
-        "monumentmetals": 425.42,
-        "apmex": 480.21,
-        "summitmetals": 449.93
-      }
-    },
     {
       "window": "2026-12-07T09:00:00.000Z",
       "median": 436.13,
@@ -365,6 +355,15 @@
         "apmex": 478.94,
         "monumentmetals": 424.18,
         "gainesvillecoins": 405.87
+      }
+    },
+    {
+      "window": "2026-12-08T09:00:00.000Z",
+      "median": 423.39,
+      "low": 405.89,
+      "vendors": {
+        "gainesvillecoins": 405.89,
+        "bullionexchanges": 423.39
       }
     }
   ]
