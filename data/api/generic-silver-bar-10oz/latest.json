@@ -1,6 +1,6 @@
 {
   "slug": "generic-silver-bar-10oz",
-  "window_start": "2026-12-08T20:00:00Z",
+  "window_start": "2026-12-08T20:30:00Z",
   "median_price": 500.6,
   "lowest_price": 472.2,
   "vendors": {
@@ -23,16 +23,18 @@
       "inStock": true
     },
     "sdbullion": {
-      "price": 529.44,
+      "price": 528.82,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 510.36,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-08T18:30:01.321Z"
     }
   },
   "availability_by_site": {
@@ -41,27 +43,15 @@
     "herobullion": false,
     "mintbuilder": true,
     "sdbullion": true,
-    "summitmetals": true,
     "bullionexchanges": true,
-    "monumentmetals": true
+    "monumentmetals": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 487.09
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-07T19:00:00.000Z",
-      "median": 497.5,
-      "low": 469.3,
-      "vendors": {
-        "mintbuilder": 469.3,
-        "summitmetals": 509.46,
-        "gainesvillecoins": 495.7,
-        "sdbullion": 526.29,
-        "apmex": 497.5
-      }
-    },
     {
       "window": "2026-12-07T20:00:00.000Z",
       "median": 500.5,
@@ -343,6 +333,14 @@
         "gainesvillecoins": 498.6,
         "apmex": 500.6,
         "sdbullion": 529.44
+      }
+    },
+    {
+      "window": "2026-12-08T20:00:00.000Z",
+      "median": 528.82,
+      "low": 528.82,
+      "vendors": {
+        "sdbullion": 528.82
       }
     }
   ]
