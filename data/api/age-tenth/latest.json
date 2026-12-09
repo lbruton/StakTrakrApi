@@ -1,23 +1,23 @@
 {
   "slug": "age-tenth",
-  "window_start": "2026-12-09T07:00:00Z",
-  "median_price": 453.28,
-  "lowest_price": 421.89,
+  "window_start": "2026-12-09T07:30:00Z",
+  "median_price": 451.85,
+  "lowest_price": 422.4,
   "vendors": {
     "apmex": {
       "price": 466.16,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
-    },
-    "bullionexchanges": {
-      "price": 439,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
     },
+    "bullionexchanges": {
+      "price": 439.16,
+      "confidence": 80,
+      "source": "firecrawl",
+      "inStock": true
+    },
     "gainesvillecoins": {
-      "price": 421.89,
+      "price": 422.4,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
@@ -48,9 +48,11 @@
     },
     "summitmetals": {
       "price": 453.28,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-09T05:30:01.889Z"
     }
   },
   "availability_by_site": {
@@ -69,21 +71,6 @@
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-08T06:00:00.000Z",
-      "median": 455.49,
-      "low": 425.06,
-      "vendors": {
-        "apmex": 469.41,
-        "jmbullion": 485.95,
-        "herobullion": 456.93,
-        "sdbullion": 455.49,
-        "monumentmetals": 444.43,
-        "summitmetals": 453.97,
-        "bullionexchanges": 442.35,
-        "gainesvillecoins": 425.06
-      }
-    },
     {
       "window": "2026-12-08T07:00:00.000Z",
       "median": 454.99,
@@ -438,6 +425,16 @@
         "bullionexchanges": 439,
         "monumentmetals": 441.69,
         "jmbullion": 483.6
+      }
+    },
+    {
+      "window": "2026-12-09T07:00:00.000Z",
+      "median": 439.16,
+      "low": 422.4,
+      "vendors": {
+        "jmbullion": 483.6,
+        "gainesvillecoins": 422.4,
+        "bullionexchanges": 439.16
       }
     }
   ]
