@@ -1,8 +1,8 @@
 {
   "slug": "ase",
-  "window_start": "2026-12-10T12:00:00Z",
-  "median_price": 54.18,
-  "lowest_price": 51.69,
+  "window_start": "2026-12-10T12:30:00Z",
+  "median_price": 54.11,
+  "lowest_price": 51.63,
   "vendors": {
     "apmex": {
       "price": 62.47,
@@ -12,7 +12,7 @@
     },
     "bullionexchanges": {
       "price": 52.55,
-      "confidence": 50,
+      "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
@@ -23,7 +23,7 @@
       "inStock": true
     },
     "herobullion": {
-      "price": 54.18,
+      "price": 54.11,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -35,7 +35,7 @@
       "inStock": true
     },
     "mintbuilder": {
-      "price": 51.69,
+      "price": 51.63,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
@@ -47,16 +47,18 @@
       "inStock": true
     },
     "sdbullion": {
-      "price": 58.36,
+      "price": 58.18,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 55.55,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-10T10:30:01.897Z"
     }
   },
   "availability_by_site": {
@@ -73,21 +75,6 @@
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-09T11:00:00.000Z",
-      "median": 55.41,
-      "low": 51.32,
-      "vendors": {
-        "monumentmetals": 53.15,
-        "gainesvillecoins": 51.55,
-        "bullionexchanges": 52.12,
-        "sdbullion": 57.85,
-        "summitmetals": 55.41,
-        "jmbullion": 62.94,
-        "mintbuilder": 51.32,
-        "apmex": 61.97
-      }
-    },
     {
       "window": "2026-12-09T12:00:00.000Z",
       "median": 53.8,
@@ -464,6 +451,16 @@
         "apmex": 62.47,
         "monumentmetals": 53.69,
         "sdbullion": 58.36
+      }
+    },
+    {
+      "window": "2026-12-10T12:00:00.000Z",
+      "median": 54.11,
+      "low": 51.63,
+      "vendors": {
+        "mintbuilder": 51.63,
+        "herobullion": 54.11,
+        "sdbullion": 58.18
       }
     }
   ]

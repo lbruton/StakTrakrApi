@@ -1,12 +1,12 @@
 {
   "slug": "kangaroo-silver",
-  "window_start": "2026-12-10T12:00:00Z",
-  "median_price": 51.47,
+  "window_start": "2026-12-10T12:30:00Z",
+  "median_price": 51.12,
   "lowest_price": 49.39,
   "vendors": {
     "apmex": {
       "price": 55.37,
-      "confidence": 50,
+      "confidence": 35,
       "source": "firecrawl",
       "inStock": true
     },
@@ -35,22 +35,24 @@
       "inStock": true
     },
     "monumentmetals": {
-      "price": 50.68,
+      "price": 50.54,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "sdbullion": {
-      "price": 51.87,
+      "price": 51.79,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 51.47,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-10T10:30:01.897Z"
     }
   },
   "availability_by_site": {
@@ -66,20 +68,6 @@
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-09T11:00:00.000Z",
-      "median": 50.41,
-      "low": 48.96,
-      "vendors": {
-        "bullionexchanges": 49.11,
-        "apmex": 54.98,
-        "monumentmetals": 50.41,
-        "sdbullion": 51.35,
-        "jmbullion": 56.94,
-        "herobullion": 50.24,
-        "mintbuilder": 48.96
-      }
-    },
     {
       "window": "2026-12-09T12:00:00.000Z",
       "median": 51.25,
@@ -435,6 +423,15 @@
         "monumentmetals": 50.68,
         "apmex": 55.37,
         "mintbuilder": 49.39
+      }
+    },
+    {
+      "window": "2026-12-10T12:00:00.000Z",
+      "median": 51.79,
+      "low": 50.54,
+      "vendors": {
+        "sdbullion": 51.79,
+        "monumentmetals": 50.54
       }
     }
   ]
