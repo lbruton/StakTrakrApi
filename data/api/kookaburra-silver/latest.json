@@ -1,11 +1,11 @@
 {
   "slug": "kookaburra-silver",
-  "window_start": "2026-12-10T13:00:00Z",
-  "median_price": 56.82,
-  "lowest_price": 52.08,
+  "window_start": "2026-12-10T13:30:00Z",
+  "median_price": 57.29,
+  "lowest_price": 52.12,
   "vendors": {
     "apmex": {
-      "price": 64.29,
+      "price": 64.36,
       "confidence": 15,
       "source": "firecrawl",
       "inStock": true
@@ -17,22 +17,24 @@
       "inStock": true
     },
     "monumentmetals": {
-      "price": 52.08,
+      "price": 52.12,
       "confidence": 35,
       "source": "firecrawl",
       "inStock": true
     },
     "sdbullion": {
-      "price": 57.21,
+      "price": 57.29,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 56.82,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-10T11:30:01.880Z"
     }
   },
   "availability_by_site": {
@@ -40,26 +42,14 @@
     "herobullion": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
     "bullionexchanges": true,
     "jmbullion": true,
-    "mintbuilder": true
+    "mintbuilder": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-09T12:00:00.000Z",
-      "median": 56.2,
-      "low": 52.61,
-      "vendors": {
-        "herobullion": 52.61,
-        "summitmetals": 56.2,
-        "monumentmetals": 52.69,
-        "sdbullion": 56.92,
-        "apmex": 64.06
-      }
-    },
     {
       "window": "2026-12-09T13:00:00.000Z",
       "median": 56.57,
@@ -344,6 +334,16 @@
         "apmex": 64.29,
         "monumentmetals": 52.08,
         "herobullion": 53.09
+      }
+    },
+    {
+      "window": "2026-12-10T13:00:00.000Z",
+      "median": 57.29,
+      "low": 52.12,
+      "vendors": {
+        "apmex": 64.36,
+        "sdbullion": 57.29,
+        "monumentmetals": 52.12
       }
     }
   ]
