@@ -1,11 +1,11 @@
 {
   "slug": "krugerrand-gold",
-  "window_start": "2026-12-10T00:00:00Z",
-  "median_price": 3945.76,
+  "window_start": "2026-12-10T00:30:00Z",
+  "median_price": 3941.4,
   "lowest_price": 3893,
   "vendors": {
     "apmex": {
-      "price": 4018.29,
+      "price": 3997.79,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -35,16 +35,18 @@
       "inStock": true
     },
     "sdbullion": {
-      "price": 3947.5,
+      "price": 3930.32,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 3998.31,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-09T22:30:01.949Z"
     }
   },
   "availability_by_site": {
@@ -54,26 +56,12 @@
     "herobullion": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "jmbullion": true
+    "jmbullion": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-08T23:00:00.000Z",
-      "median": 3863.41,
-      "low": 3810.4,
-      "vendors": {
-        "gainesvillecoins": 3822.59,
-        "summitmetals": 3915.73,
-        "bullionexchanges": 3810.4,
-        "monumentmetals": 3837.8,
-        "sdbullion": 3866.56,
-        "apmex": 3934.79,
-        "herobullion": 3863.41
-      }
-    },
     {
       "window": "2026-12-09T00:00:00.000Z",
       "median": 3878.89,
@@ -396,6 +384,15 @@
         "monumentmetals": 3941.4,
         "sdbullion": 3947.5,
         "apmex": 4018.29
+      }
+    },
+    {
+      "window": "2026-12-10T00:00:00.000Z",
+      "median": 3997.79,
+      "low": 3930.32,
+      "vendors": {
+        "apmex": 3997.79,
+        "sdbullion": 3930.32
       }
     }
   ]
