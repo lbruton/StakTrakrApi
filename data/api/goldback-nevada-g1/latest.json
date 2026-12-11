@@ -1,7 +1,7 @@
 {
   "slug": "goldback-nevada-g1",
-  "window_start": "2026-12-11T16:00:00Z",
-  "median_price": 8.07,
+  "window_start": "2026-12-11T16:30:00Z",
+  "median_price": 8.1,
   "lowest_price": 7.14,
   "vendors": {
     "bullionexchanges": {
@@ -11,33 +11,29 @@
       "inStock": true
     },
     "herobullion": {
-      "price": 8.07,
+      "price": 8.1,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
+    },
+    "apmex": {
+      "price": 7.15,
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-11T06:30:01.384Z"
     }
   },
   "availability_by_site": {
-    "apmex": false,
     "bullionexchanges": true,
     "herobullion": true,
+    "apmex": true,
     "sdbullion": true
   },
-  "last_known_price_by_site": {
-    "apmex": 7.15
-  },
+  "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-10T15:00:00.000Z",
-      "median": 7.33,
-      "low": 7.11,
-      "vendors": {
-        "apmex": 7.33,
-        "bullionexchanges": 7.11,
-        "herobullion": 8.17
-      }
-    },
     {
       "window": "2026-12-10T16:00:00.000Z",
       "median": 7.32,
@@ -265,6 +261,14 @@
       "vendors": {
         "bullionexchanges": 7.14,
         "herobullion": 8.07
+      }
+    },
+    {
+      "window": "2026-12-11T16:00:00.000Z",
+      "median": 8.1,
+      "low": 8.1,
+      "vendors": {
+        "herobullion": 8.1
       }
     }
   ]
