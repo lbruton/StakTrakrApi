@@ -1,6 +1,6 @@
 {
   "slug": "krugerrand-silver",
-  "window_start": "2026-12-12T05:00:00Z",
+  "window_start": "2026-12-12T05:30:00Z",
   "median_price": 48.3,
   "lowest_price": 46.37,
   "vendors": {
@@ -30,9 +30,11 @@
     },
     "sdbullion": {
       "price": 51.43,
-      "confidence": 50,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-12T03:30:01.659Z"
     }
   },
   "availability_by_site": {
@@ -40,26 +42,14 @@
     "herobullion": true,
     "mintbuilder": true,
     "monumentmetals": true,
-    "sdbullion": true,
     "bullionexchanges": true,
     "jmbullion": true,
+    "sdbullion": true,
     "summitmetals": true
   },
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-11T04:00:00.000Z",
-      "median": 47.14,
-      "low": 45.2,
-      "vendors": {
-        "apmex": 53.45,
-        "monumentmetals": 46.96,
-        "sdbullion": 50.32,
-        "mintbuilder": 45.2,
-        "herobullion": 47.14
-      }
-    },
     {
       "window": "2026-12-11T05:00:00.000Z",
       "median": 47.19,
@@ -344,6 +334,15 @@
         "mintbuilder": 46.37,
         "herobullion": 48.3,
         "monumentmetals": 48.13
+      }
+    },
+    {
+      "window": "2026-12-12T05:00:00.000Z",
+      "median": 54.55,
+      "low": 48.3,
+      "vendors": {
+        "herobullion": 48.3,
+        "apmex": 54.55
       }
     }
   ]
