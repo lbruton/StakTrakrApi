@@ -1,32 +1,34 @@
 {
   "slug": "britannia-silver",
-  "window_start": "2026-12-14T18:00:00Z",
-  "median_price": 49.18,
-  "lowest_price": 44.47,
+  "window_start": "2026-12-14T18:30:00Z",
+  "median_price": 47.12,
+  "lowest_price": 44.71,
   "vendors": {
     "apmex": {
-      "price": 52.66,
-      "confidence": 50,
+      "price": 52.8,
+      "confidence": 35,
       "source": "firecrawl",
       "inStock": true
     },
     "mintbuilder": {
-      "price": 44.47,
-      "confidence": 15,
+      "price": 44.71,
+      "confidence": 50,
       "source": "firecrawl",
       "inStock": true
     },
     "monumentmetals": {
       "price": 47.12,
-      "confidence": 50,
+      "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "summitmetals": {
       "price": 49.18,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-14T16:30:01.449Z"
     }
   },
   "availability_by_site": {
@@ -34,27 +36,16 @@
     "herobullion": false,
     "mintbuilder": true,
     "monumentmetals": true,
-    "summitmetals": true,
     "bullionexchanges": true,
     "jmbullion": true,
-    "sdbullion": true
+    "sdbullion": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 50.17
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-13T17:00:00.000Z",
-      "median": 51.13,
-      "low": 46.53,
-      "vendors": {
-        "apmex": 54.55,
-        "monumentmetals": 49.08,
-        "mintbuilder": 46.53,
-        "summitmetals": 51.13
-      }
-    },
     {
       "window": "2026-12-13T18:00:00.000Z",
       "median": 51.13,
@@ -312,6 +303,15 @@
         "apmex": 52.66,
         "monumentmetals": 47.12,
         "mintbuilder": 44.47
+      }
+    },
+    {
+      "window": "2026-12-14T18:00:00.000Z",
+      "median": 52.8,
+      "low": 44.71,
+      "vendors": {
+        "apmex": 52.8,
+        "mintbuilder": 44.71
       }
     }
   ]
