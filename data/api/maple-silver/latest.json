@@ -1,8 +1,8 @@
 {
   "slug": "maple-silver",
-  "window_start": "2026-12-14T01:00:00Z",
-  "median_price": 50.26,
-  "lowest_price": 47.52,
+  "window_start": "2026-12-14T01:30:00Z",
+  "median_price": 50.08,
+  "lowest_price": 47.38,
   "vendors": {
     "apmex": {
       "price": 55.75,
@@ -29,7 +29,7 @@
       "inStock": true
     },
     "mintbuilder": {
-      "price": 47.52,
+      "price": 47.38,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
@@ -48,9 +48,11 @@
     },
     "summitmetals": {
       "price": 55.34,
-      "confidence": 15,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-13T23:30:01.382Z"
     }
   },
   "availability_by_site": {
@@ -61,27 +63,12 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-13T00:00:00.000Z",
-      "median": 50.02,
-      "low": 47.37,
-      "vendors": {
-        "monumentmetals": 49.98,
-        "herobullion": 50.02,
-        "apmex": 55.55,
-        "sdbullion": 55.43,
-        "jmbullion": 49.53,
-        "summitmetals": 55.22,
-        "gainesvillecoins": 48.52,
-        "mintbuilder": 47.37
-      }
-    },
     {
       "window": "2026-12-13T01:00:00.000Z",
       "median": 50.02,
@@ -436,6 +423,14 @@
         "jmbullion": 49.68,
         "mintbuilder": 47.52,
         "herobullion": 50.26
+      }
+    },
+    {
+      "window": "2026-12-14T01:00:00.000Z",
+      "median": 47.38,
+      "low": 47.38,
+      "vendors": {
+        "mintbuilder": 47.38
       }
     }
   ]
