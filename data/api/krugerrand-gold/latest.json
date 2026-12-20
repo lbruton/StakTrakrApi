@@ -1,11 +1,29 @@
 {
   "slug": "krugerrand-gold",
   "window_start": "2026-12-20T22:30:00Z",
-  "median_price": 3765.02,
+  "median_price": 3768.28,
   "lowest_price": 3761.6,
   "vendors": {
+    "apmex": {
+      "price": 3833.39,
+      "confidence": 80,
+      "source": "firecrawl",
+      "inStock": true
+    },
+    "herobullion": {
+      "price": 3768.28,
+      "confidence": 80,
+      "source": "firecrawl",
+      "inStock": true
+    },
     "monumentmetals": {
       "price": 3761.6,
+      "confidence": 80,
+      "source": "firecrawl",
+      "inStock": true
+    },
+    "sdbullion": {
+      "price": 3768.58,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -15,51 +33,21 @@
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
-    },
-    "apmex": {
-      "price": 3833.39,
-      "confidence": null,
-      "source": "turso_last_known",
-      "inStock": true,
-      "stale": true,
-      "stale_since": "2026-12-20T18:30:01.938Z"
-    },
-    "gainesvillecoins": {
-      "price": 3742.65,
-      "confidence": null,
-      "source": "turso_last_known",
-      "inStock": true,
-      "stale": true,
-      "stale_since": "2026-12-20T07:30:01.705Z"
-    },
-    "herobullion": {
-      "price": 3768.28,
-      "confidence": null,
-      "source": "turso_last_known",
-      "inStock": true,
-      "stale": true,
-      "stale_since": "2026-12-20T17:30:01.832Z"
-    },
-    "sdbullion": {
-      "price": 3768.58,
-      "confidence": null,
-      "source": "turso_last_known",
-      "inStock": true,
-      "stale": true,
-      "stale_since": "2026-12-20T18:30:01.938Z"
     }
   },
   "availability_by_site": {
-    "monumentmetals": true,
-    "summitmetals": true,
     "apmex": true,
-    "bullionexchanges": true,
-    "gainesvillecoins": true,
+    "gainesvillecoins": false,
     "herobullion": true,
-    "jmbullion": true,
-    "sdbullion": true
+    "monumentmetals": true,
+    "sdbullion": true,
+    "summitmetals": true,
+    "bullionexchanges": true,
+    "jmbullion": true
   },
-  "last_known_price_by_site": {},
+  "last_known_price_by_site": {
+    "gainesvillecoins": 3742.65
+  },
   "last_available_date_by_site": {},
   "windows_24h": [
     {
@@ -319,11 +307,14 @@
     },
     {
       "window": "2026-12-20T22:00:00.000Z",
-      "median": 3765.02,
+      "median": 3768.28,
       "low": 3761.6,
       "vendors": {
         "summitmetals": 3765.02,
-        "monumentmetals": 3761.6
+        "monumentmetals": 3761.6,
+        "sdbullion": 3768.58,
+        "herobullion": 3768.28,
+        "apmex": 3833.39
       }
     }
   ]
