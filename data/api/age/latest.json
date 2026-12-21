@@ -1,8 +1,8 @@
 {
   "slug": "age",
-  "window_start": "2026-12-21T08:00:00Z",
-  "median_price": 3870.69,
-  "lowest_price": 3859.98,
+  "window_start": "2026-12-21T08:30:00Z",
+  "median_price": 3879.39,
+  "lowest_price": 3853.45,
   "vendors": {
     "apmex": {
       "price": 3870.69,
@@ -22,17 +22,19 @@
       "source": "firecrawl",
       "inStock": true
     },
-    "monumentmetals": {
-      "price": 3859.98,
+    "sdbullion": {
+      "price": 3853.45,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
-    "sdbullion": {
-      "price": 3863.69,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+    "monumentmetals": {
+      "price": 3859.98,
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-21T06:30:02.139Z"
     }
   },
   "availability_by_site": {
@@ -41,10 +43,10 @@
     "herobullion": false,
     "jmbullion": true,
     "mintbuilder": true,
-    "monumentmetals": true,
     "sdbullion": true,
     "summitmetals": false,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "monumentmetals": true
   },
   "last_known_price_by_site": {
     "gainesvillecoins": 3865.15,
@@ -53,19 +55,6 @@
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-20T07:00:00.000Z",
-      "median": 3873.39,
-      "low": 3862.28,
-      "vendors": {
-        "apmex": 3873.39,
-        "mintbuilder": 3885.59,
-        "jmbullion": 3983.1,
-        "monumentmetals": 3862.28,
-        "gainesvillecoins": 3865.15,
-        "sdbullion": 3868.6
-      }
-    },
     {
       "window": "2026-12-20T08:00:00.000Z",
       "median": 3873.39,
@@ -315,6 +304,14 @@
         "apmex": 3870.69,
         "jmbullion": 3983.08,
         "sdbullion": 3863.69
+      }
+    },
+    {
+      "window": "2026-12-21T08:00:00.000Z",
+      "median": 3853.45,
+      "low": 3853.45,
+      "vendors": {
+        "sdbullion": 3853.45
       }
     }
   ]
