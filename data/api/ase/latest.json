@@ -1,11 +1,11 @@
 {
   "slug": "ase",
-  "window_start": "2026-12-24T19:00:00Z",
+  "window_start": "2026-12-24T19:30:00Z",
   "median_price": 50.24,
   "lowest_price": 48.45,
   "vendors": {
     "apmex": {
-      "price": 59.4,
+      "price": 59.37,
       "confidence": 15,
       "source": "firecrawl",
       "inStock": true
@@ -17,13 +17,13 @@
       "inStock": true
     },
     "herobullion": {
-      "price": 50.26,
+      "price": 50.29,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
     "jmbullion": {
-      "price": 53.37,
+      "price": 53.34,
       "confidence": 50,
       "source": "firecrawl",
       "inStock": true
@@ -35,7 +35,7 @@
       "inStock": true
     },
     "monumentmetals": {
-      "price": 50.18,
+      "price": 50.2,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -48,9 +48,11 @@
     },
     "summitmetals": {
       "price": 49.24,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2026-12-24T17:30:01.761Z"
     }
   },
   "availability_by_site": {
@@ -69,21 +71,6 @@
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-23T18:00:00.000Z",
-      "median": 49.23,
-      "low": 47.07,
-      "vendors": {
-        "mintbuilder": 47.07,
-        "jmbullion": 52.46,
-        "bullionexchanges": 49.14,
-        "summitmetals": 48.28,
-        "apmex": 58.37,
-        "sdbullion": 49.25,
-        "herobullion": 49.22,
-        "monumentmetals": 49.23
-      }
-    },
     {
       "window": "2026-12-23T19:00:00.000Z",
       "median": 49.29,
@@ -438,6 +425,17 @@
         "bullionexchanges": 50.08,
         "mintbuilder": 48.45,
         "herobullion": 50.26
+      }
+    },
+    {
+      "window": "2026-12-24T19:00:00.000Z",
+      "median": 53.34,
+      "low": 50.2,
+      "vendors": {
+        "herobullion": 50.29,
+        "jmbullion": 53.34,
+        "apmex": 59.37,
+        "monumentmetals": 50.2
       }
     }
   ]
