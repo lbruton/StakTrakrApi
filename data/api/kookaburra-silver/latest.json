@@ -1,12 +1,12 @@
 {
   "slug": "kookaburra-silver",
-  "window_start": "2027-01-01T20:00:00Z",
-  "median_price": 55.06,
+  "window_start": "2027-01-01T20:30:00Z",
+  "median_price": 53.89,
   "lowest_price": 53.01,
   "vendors": {
     "apmex": {
       "price": 53.01,
-      "confidence": 50,
+      "confidence": 80,
       "source": "firecrawl",
       "inStock": true
     },
@@ -24,9 +24,11 @@
     },
     "summitmetals": {
       "price": 55.06,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2027-01-01T18:30:01.808Z"
     }
   },
   "availability_by_site": {
@@ -36,8 +38,8 @@
     "mintbuilder": false,
     "monumentmetals": false,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {
     "herobullion": 50.73,
@@ -46,17 +48,6 @@
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-31T19:00:00.000Z",
-      "median": 55.15,
-      "low": 53.12,
-      "vendors": {
-        "jmbullion": 62.93,
-        "summitmetals": 55.15,
-        "apmex": 53.12,
-        "sdbullion": 53.99
-      }
-    },
     {
       "window": "2026-12-31T20:00:00.000Z",
       "median": 55.02,
@@ -313,6 +304,14 @@
         "jmbullion": 62.89,
         "apmex": 53.01,
         "sdbullion": 53.89
+      }
+    },
+    {
+      "window": "2027-01-01T20:00:00.000Z",
+      "median": 62.89,
+      "low": 62.89,
+      "vendors": {
+        "jmbullion": 62.89
       }
     }
   ]
