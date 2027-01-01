@@ -1,6 +1,6 @@
 {
   "slug": "age-tenth",
-  "window_start": "2027-01-01T12:00:00Z",
+  "window_start": "2027-01-01T12:30:00Z",
   "median_price": 430.6,
   "lowest_price": 399.89,
   "vendors": {
@@ -11,7 +11,7 @@
       "inStock": true
     },
     "gainesvillecoins": {
-      "price": 425.11,
+      "price": 425.09,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -48,9 +48,11 @@
     },
     "summitmetals": {
       "price": 422.41,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2027-01-01T10:30:02.194Z"
     }
   },
   "availability_by_site": {
@@ -61,27 +63,12 @@
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": true,
-    "bullionexchanges": true
+    "bullionexchanges": true,
+    "summitmetals": true
   },
   "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-31T11:00:00.000Z",
-      "median": 428.27,
-      "low": 397.4,
-      "vendors": {
-        "gainesvillecoins": 418.52,
-        "summitmetals": 418.95,
-        "mintbuilder": 397.4,
-        "jmbullion": 462.37,
-        "sdbullion": 428.27,
-        "monumentmetals": 420.47,
-        "apmex": 446.93,
-        "herobullion": 431.74
-      }
-    },
     {
       "window": "2026-12-31T12:00:00.000Z",
       "median": 428.06,
@@ -432,6 +419,18 @@
         "apmex": 448.15,
         "jmbullion": 463.64,
         "gainesvillecoins": 425.11
+      }
+    },
+    {
+      "window": "2027-01-01T12:00:00.000Z",
+      "median": 425.09,
+      "low": 399.89,
+      "vendors": {
+        "mintbuilder": 399.89,
+        "jmbullion": 463.64,
+        "apmex": 448.15,
+        "monumentmetals": 422.35,
+        "gainesvillecoins": 425.09
       }
     }
   ]
