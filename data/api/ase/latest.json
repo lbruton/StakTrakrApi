@@ -1,6 +1,6 @@
 {
   "slug": "ase",
-  "window_start": "2027-01-01T08:00:00Z",
+  "window_start": "2027-01-01T08:30:00Z",
   "median_price": 48.96,
   "lowest_price": 46.96,
   "vendors": {
@@ -48,9 +48,11 @@
     },
     "summitmetals": {
       "price": 48,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2027-01-01T06:30:01.322Z"
     }
   },
   "availability_by_site": {
@@ -69,20 +71,6 @@
   },
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2026-12-31T07:00:00.000Z",
-      "median": 48.68,
-      "low": 47.03,
-      "vendors": {
-        "jmbullion": 59.75,
-        "sdbullion": 49.91,
-        "mintbuilder": 47.03,
-        "bullionexchanges": 48.68,
-        "herobullion": 48.61,
-        "monumentmetals": 47.38,
-        "apmex": 58.97
-      }
-    },
     {
       "window": "2026-12-31T08:00:00.000Z",
       "median": 48.84,
@@ -431,6 +419,15 @@
         "apmex": 59.01,
         "mintbuilder": 46.96,
         "sdbullion": 49.89
+      }
+    },
+    {
+      "window": "2027-01-01T08:00:00.000Z",
+      "median": 48.65,
+      "low": 48.61,
+      "vendors": {
+        "monumentmetals": 48.65,
+        "bullionexchanges": 48.61
       }
     }
   ]
