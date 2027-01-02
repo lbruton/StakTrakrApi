@@ -1,17 +1,11 @@
 {
   "slug": "maple-gold",
-  "window_start": "2027-01-02T03:00:00Z",
-  "median_price": 3699.09,
+  "window_start": "2027-01-02T03:30:00Z",
+  "median_price": 3728.31,
   "lowest_price": 3677.39,
   "vendors": {
     "apmex": {
       "price": 3766.59,
-      "confidence": 80,
-      "source": "firecrawl",
-      "inStock": true
-    },
-    "gainesvillecoins": {
-      "price": 3684.79,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -34,6 +28,14 @@
       "source": "firecrawl",
       "inStock": true
     },
+    "gainesvillecoins": {
+      "price": 3684.79,
+      "confidence": null,
+      "source": "turso_last_known",
+      "inStock": true,
+      "stale": true,
+      "stale_since": "2027-01-02T01:30:01.981Z"
+    },
     "jmbullion": {
       "price": 3757.36,
       "confidence": null,
@@ -45,33 +47,18 @@
   },
   "availability_by_site": {
     "apmex": true,
-    "gainesvillecoins": true,
     "herobullion": false,
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
-    "summitmetals": false,
     "bullionexchanges": true,
-    "jmbullion": true
+    "gainesvillecoins": true,
+    "jmbullion": true,
+    "summitmetals": true
   },
-  "last_known_price_by_site": {
-    "summitmetals": 3890.93
-  },
+  "last_known_price_by_site": {},
   "last_available_date_by_site": {},
   "windows_24h": [
-    {
-      "window": "2027-01-01T02:00:00.000Z",
-      "median": 3700.48,
-      "low": 3677.39,
-      "vendors": {
-        "mintbuilder": 3677.39,
-        "jmbullion": 3700.48,
-        "monumentmetals": 3699.09,
-        "gainesvillecoins": 3684.79,
-        "apmex": 3766.59,
-        "sdbullion": 3727.42
-      }
-    },
     {
       "window": "2027-01-01T03:00:00.000Z",
       "median": 3699.09,
@@ -361,6 +348,14 @@
         "monumentmetals": 3699.09,
         "apmex": 3766.59,
         "sdbullion": 3728.31
+      }
+    },
+    {
+      "window": "2027-01-02T03:00:00.000Z",
+      "median": 3766.59,
+      "low": 3766.59,
+      "vendors": {
+        "apmex": 3766.59
       }
     }
   ]
