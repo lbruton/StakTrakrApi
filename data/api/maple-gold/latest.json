@@ -1,11 +1,17 @@
 {
   "slug": "maple-gold",
   "window_start": "2027-01-02T03:30:00Z",
-  "median_price": 3728.31,
+  "median_price": 3699.09,
   "lowest_price": 3677.39,
   "vendors": {
     "apmex": {
       "price": 3766.59,
+      "confidence": 80,
+      "source": "firecrawl",
+      "inStock": true
+    },
+    "gainesvillecoins": {
+      "price": 3685.32,
       "confidence": 80,
       "source": "firecrawl",
       "inStock": true
@@ -28,14 +34,6 @@
       "source": "firecrawl",
       "inStock": true
     },
-    "gainesvillecoins": {
-      "price": 3684.79,
-      "confidence": null,
-      "source": "turso_last_known",
-      "inStock": true,
-      "stale": true,
-      "stale_since": "2027-01-02T01:30:01.981Z"
-    },
     "jmbullion": {
       "price": 3757.36,
       "confidence": null,
@@ -47,16 +45,18 @@
   },
   "availability_by_site": {
     "apmex": true,
+    "gainesvillecoins": true,
     "herobullion": false,
     "mintbuilder": true,
     "monumentmetals": true,
     "sdbullion": true,
+    "summitmetals": false,
     "bullionexchanges": true,
-    "gainesvillecoins": true,
-    "jmbullion": true,
-    "summitmetals": true
+    "jmbullion": true
   },
-  "last_known_price_by_site": {},
+  "last_known_price_by_site": {
+    "summitmetals": 3890.93
+  },
   "last_available_date_by_site": {},
   "windows_24h": [
     {
@@ -352,10 +352,14 @@
     },
     {
       "window": "2027-01-02T03:00:00.000Z",
-      "median": 3766.59,
-      "low": 3766.59,
+      "median": 3699.09,
+      "low": 3677.39,
       "vendors": {
-        "apmex": 3766.59
+        "apmex": 3766.59,
+        "gainesvillecoins": 3685.32,
+        "monumentmetals": 3699.09,
+        "mintbuilder": 3677.39,
+        "sdbullion": 3728.31
       }
     }
   ]
